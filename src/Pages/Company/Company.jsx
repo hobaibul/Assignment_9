@@ -17,7 +17,7 @@ const Company = ({ data }) => {
             </div>
             <h1 className='font-bold text-[#0F1724] text-2xl text-center'>{name}</h1>
             <div className='flex justify-center mt-5'>
-                <div class="badge badge-outline bg-[#DFE3F5] px-5 py-4 font-semibold text-[#766df4] ">02 Jobs</div>
+                <div className="badge badge-outline bg-[#DFE3F5] px-5 py-4 font-semibold text-[#766df4] ">02 Jobs</div>
             </div>
         </Link>
     );

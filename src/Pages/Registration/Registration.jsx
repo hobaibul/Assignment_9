@@ -3,7 +3,7 @@ import { NavLink, useLocation, useNavigate } from 'react-router';
 import { MainContext } from '../../RootLayout/RootLayout';
 
 const Registration = () => {
-    const { handleRegistrationWithContext, setUser } = useContext(MainContext);
+    const { handleRegistrationWithContext, setUser, handleUpdatedProfile } = useContext(MainContext);
     console.log(handleRegistrationWithContext);
 
     const location = useLocation();
@@ -15,6 +15,7 @@ const Registration = () => {
         e.preventDefault();
 
         const name = e.target.name.value;
+        const photo = e.target.photo.value;
         const email = e.target.email.value;
         const password = e.target.password.value;
         const Confirm_Password = e.target.Confirm_Password.value;
@@ -40,7 +41,14 @@ const Registration = () => {
         handleRegistrationWithContext(email, password)
             .then((result) => {
                 const CurrentUser = result.user;
-                setUser(CurrentUser);
+
+                handleUpdatedProfile({ displayName: name, photoURL: photo }).then(() => {
+                    setUser({...CurrentUser, displayName: name, photoURL: photo});
+                }).catch((error) => {
+                    console.log(error);
+                    setUser(CurrentUser);
+                });
+
                 navigation(from ? from : "/");
 
                 alert("User Registration Successfully");
@@ -62,6 +70,10 @@ const Registration = () => {
                     <div bis_skin_checked="1">
                         <label htmlFor="name" className="block mb-2 text-sm">Name</label>
                         <input type="text" name="name" id="name" placeholder="leroy@jenkins.com" className="w-full px-3 py-2 border rounded-md dark:border-gray-300 dark:bg-gray-50 dark:text-gray-800" />
+                    </div>
+                    <div bis_skin_checked="1">
+                        <label htmlFor="photoc  " className="block mb-2 text-sm">Photo Url</label>
+                        <input type="text" name="photo" id="photo" placeholder="photo url" className="w-full px-3 py-2 border rounded-md dark:border-gray-300 dark:bg-gray-50 dark:text-gray-800" />
                     </div>
                     <div bis_skin_checked="1">
                         <label htmlFor="email" className="block mb-2 text-sm">Email address</label>

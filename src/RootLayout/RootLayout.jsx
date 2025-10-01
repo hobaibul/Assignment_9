@@ -2,7 +2,7 @@ import React, { createContext, useEffect, useState } from 'react';
 import { Outlet } from 'react-router';
 import Header from '../Component/Header/Header';
 import { auth } from '../firebase/firebase.config';
-import { createUserWithEmailAndPassword, onAuthStateChanged, sendPasswordResetEmail, signInWithEmailAndPassword, signOut } from 'firebase/auth';
+import { createUserWithEmailAndPassword, onAuthStateChanged, sendPasswordResetEmail, signInWithEmailAndPassword, signOut, updateProfile } from 'firebase/auth';
 
 export const MainContext = createContext();
 
@@ -25,6 +25,10 @@ const RootLayout = () => {
                 // Password reset email sent!
                 // ..
             })
+    }
+
+    const handleUpdatedProfile = (updatedData) => {
+        return updateProfile(auth.currentUser, updatedData)
     }
 
     const handleLogOut = () => {
@@ -61,7 +65,8 @@ const RootLayout = () => {
         setUser,
         loading,
         user,
-        handleForgetPassword
+        handleForgetPassword,
+        handleUpdatedProfile
     }
     return (
         <div>

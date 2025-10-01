@@ -29,7 +29,10 @@ export const router = createBrowserRouter([
                     </PrivateRoute>
                 )
             },
-          
+            {
+                path: "/company",
+                Component: Company,
+            },
             {
                 path: "/login",
                 Component: Login,

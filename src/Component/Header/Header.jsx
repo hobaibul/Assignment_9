@@ -5,7 +5,7 @@ import { MainContext } from '../../RootLayout/RootLayout';
 const Header = () => {
     const navigation = useNavigate();
 
-    const { handleLogOut } = useContext(MainContext);
+    const { handleLogOut, user } = useContext(MainContext);
     return (
 
         <div>
@@ -38,6 +38,10 @@ const Header = () => {
                         <button onClick={() => navigation('/login')} className="self-center px-8 py-3 rounded">Login</button>
                         <button onClick={() => navigation('/registration')} className="self-center px-8 py-3 font-semibold rounded dark:bg-violet-600 dark:text-gray-50">Registration</button>
                         <button onClick={handleLogOut} className="self-center px-8 py-3 font-semibold rounded dark:bg-violet-600 dark:text-gray-50">LogOut</button>
+
+                        <div className='w-10 h-10 rounded-full bg-primary'>
+                            <img src={`${user ? user.photoURL : ""}`} alt="" />
+                        </div>
                     </div>
                     <button className="p-4 lg:hidden">
                         <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" className="w-6 h-6 dark:text-gray-800">
