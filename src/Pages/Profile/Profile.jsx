@@ -12,15 +12,6 @@ const Profile = () => {
     console.log(user)
     return (
         <div>
-            <h1>
-                Profile
-            </h1>
-
-
-
-
-
-
             <div className='flex gap-8  w-10/12 mx-auto mb-20 mt-10'>
                 <div className="h-full p-3 space-y-2 w-4/12 bg-hero shadow text-gray-800 " >
                     <div className="mx-auto mt-10" >

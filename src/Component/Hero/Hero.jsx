@@ -1,8 +1,12 @@
-import React from 'react';
+import React, { useContext, useState } from 'react';
 import HeroImg from "../../assets/image/Hero.jpg"
 import { BiSolidQuoteLeft } from 'react-icons/bi';
+import { Link } from 'react-router';
+import { MainContext } from '../../RootLayout/RootLayout';
 
 const Hero = () => {
+
+    const { user } = useContext(MainContext);
     return (
         <div>
             <div>
@@ -15,8 +19,10 @@ const Hero = () => {
                             <p className="mt-6 mb-8 text-xl text-gray-500 sm:mb-12">Find jobs, create trackable resumes and enrich your applications.Carefully crafted after analyzing the needs of different industries.
                             </p>
                             <div className="flex flex-col space-y-4 sm:items-center sm:justify-center sm:flex-row sm:space-y-0 sm:space-x-4 lg:justify-start" bis_skin_checked="1">
-                                <a rel="noopener noreferrer" href="#" className="px-8 py-3 text-lg font-semibold rounded dark:bg-violet-600 dark:text-gray-50">Login</a>
-                                <a rel="noopener noreferrer" href="#" className="px-8 py-3 text-lg font-semibold border rounded border-gray-800">Registration</a>
+                                {user ? "" : <>
+                                    <Link to="/login" rel="noopener noreferrer" href="#" className="px-8 py-3 text-lg font-semibold rounded bg-violet-600 text-gray-50">Login</Link>
+                                    <Link to="/registration" rel="noopener noreferrer" href="#" className="px-8 py-3 text-lg font-semibold border rounded border-gray-800">Registration</Link>
+                                </>}
                             </div>
                         </div>
                         <div className="flex items-center justify-center p-6 mt-8 lg:mt-0 sm:h-80 lg:h-96 xl:h-112 2xl:h-128 relative" bis_skin_checked="1">

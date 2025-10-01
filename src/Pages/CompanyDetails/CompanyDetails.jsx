@@ -97,11 +97,11 @@ const CompanyDetails = () => {
 
 
                 <div>
-                    <h1>Jobs All</h1>
+                    <h1 className='text-center text-[#7f22fe] font-bold text-3xl mb-10'>Jobs</h1>
                     <div>
                         {CompanyData.jobs.map((job) => (
                             <div key={job.id}>
-                            
+
 
                                 <div>
                                     <div className='w-10/12 mx-auto mb-20'>
@@ -111,7 +111,7 @@ const CompanyDetails = () => {
                                             </div>
                                             <div>
                                                 <h1>{job.title}</h1>
-                                              
+
                                             </div>
                                             <div className='flex items-center gap-2'>
                                                 <span><FaLocationDot /></span>
