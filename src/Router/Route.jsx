@@ -8,6 +8,7 @@ import Registration from "../Pages/Registration/Registration.jsx";
 import CompanyDetails from "../Pages/CompanyDetails/CompanyDetails.jsx";
 import JobDetails from "../Pages/JobDetails/JobDetails.jsx";
 import PrivateRoute from "../Component/PrivateRoute/PrivateRoute.jsx";
+import Profile from "../Pages/Profile/Profile.jsx";
 
 export const router = createBrowserRouter([
     {
@@ -40,16 +41,11 @@ export const router = createBrowserRouter([
                 path: "/registration",
                 Component: Registration,
             },
-            {
-                path: "/Companydetails/:id",
-                element: (
-                    <PrivateRoute>
-                        <CompanyDetails></CompanyDetails>
-                    </PrivateRoute>
-                ),
-                loader: () => fetch('/Data.json'),
 
-            },
+            {
+                path: "/profile",
+                Component: Profile
+            }
 
 
         ]
