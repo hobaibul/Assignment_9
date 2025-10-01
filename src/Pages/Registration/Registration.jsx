@@ -43,13 +43,15 @@ const Registration = () => {
                 const CurrentUser = result.user;
 
                 handleUpdatedProfile({ displayName: name, photoURL: photo }).then(() => {
-                    setUser({...CurrentUser, displayName: name, photoURL: photo});
+                    setUser({ ...CurrentUser, displayName: name, photoURL: photo });
+
+                    navigation(from ? from : "/");
                 }).catch((error) => {
                     console.log(error);
                     setUser(CurrentUser);
                 });
 
-                navigation(from ? from : "/");
+
 
                 alert("User Registration Successfully");
             }).catch((error) => {

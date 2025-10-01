@@ -1,5 +1,5 @@
 import React, { useContext } from 'react';
-import { NavLink, useNavigate } from 'react-router';
+import { Link, NavLink, useNavigate } from 'react-router';
 import { MainContext } from '../../RootLayout/RootLayout';
 
 const Header = () => {
@@ -39,8 +39,10 @@ const Header = () => {
                         <button onClick={() => navigation('/registration')} className="self-center px-8 py-3 font-semibold rounded dark:bg-violet-600 dark:text-gray-50">Registration</button>
                         <button onClick={handleLogOut} className="self-center px-8 py-3 font-semibold rounded dark:bg-violet-600 dark:text-gray-50">LogOut</button>
 
-                        <div className='w-10 h-10 rounded-full bg-primary'>
-                            <img src={`${user ? user.photoURL : ""}`} alt="" />
+                        <div className='w-12 h-12 rounded-full bg-primary p-1'>
+                            <Link to="/Profile">
+                                <img src={`${user ? user.photoURL : ""}`} alt="" />
+                            </Link>
                         </div>
                     </div>
                     <button className="p-4 lg:hidden">
