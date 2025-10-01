@@ -68,7 +68,7 @@ const RootLayout = () => {
             <MainContext.Provider value={ContextValue}>
                 <Header></Header>
 
-              
+                <Outlet></Outlet>
             </MainContext.Provider>
         </div>
     );
