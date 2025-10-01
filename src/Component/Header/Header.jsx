@@ -39,7 +39,7 @@ const Header = () => {
                         <button onClick={() => navigation('/registration')} className="self-center px-8 py-3 font-semibold rounded dark:bg-violet-600 dark:text-gray-50">Registration</button>
                         <button onClick={handleLogOut} className="self-center px-8 py-3 font-semibold rounded dark:bg-violet-600 dark:text-gray-50">LogOut</button>
 
-                        <div className='w-12 h-12 rounded-full bg-primary p-1'>
+                        <div className='w-12 h-12 rounded-full '>
                             <Link to="/Profile">
                                 <img src={`${user ? user.photoURL : ""}`} alt="" />
                             </Link>

@@ -9,6 +9,7 @@ import CompanyDetails from "../Pages/CompanyDetails/CompanyDetails.jsx";
 import JobDetails from "../Pages/JobDetails/JobDetails.jsx";
 import PrivateRoute from "../Component/PrivateRoute/PrivateRoute.jsx";
 import Profile from "../Pages/Profile/Profile.jsx";
+import CompanyPage from "../Pages/CompanyPage/CompanyPage.jsx";
 
 export const router = createBrowserRouter([
     {
@@ -58,6 +59,11 @@ export const router = createBrowserRouter([
                         <Profile></Profile>
                     </PrivateRoute>
                 )
+            },
+            {
+                path: "/companypage",
+                loader: () => fetch('/Data.json'),
+                Component: CompanyPage
             }
 
 
