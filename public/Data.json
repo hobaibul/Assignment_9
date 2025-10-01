@@ -1,0 +1,469 @@
+[
+  {
+    "id": "comp-001",
+    "name": "TechWave Labs",
+    "logo": "https://images.seeklogo.com/logo-png/13/1/techwave-2001-logo-png_seeklogo-136578.png",
+    "location": "San Francisco, CA, USA",
+    "website": "https://techwavelabs.dev",
+    "industry": "Software Development",
+    "owner": "Charles Dickens",
+    "employees": "1500 - 1850",
+    "established": "July 10 2017",
+    "jobs": [
+      {
+        "id": "job-001",
+        "title": "Frontend Engineer",
+        "bannerImage": "https://source.unsplash.com/1200x400/?frontend,developer,code",
+        "location": "Remote",
+        "salary": "$85,000 - $110,000",
+        "jobType": "Part-time",
+        "description": "Build responsive, accessible web interfaces and collaborate with design and backend teams.",
+        "requirements": [
+          "Proficient in HTML, CSS, and modern JavaScript (ES6+)",
+          "Experience with React (hooks, context) or Vue 3",
+          "Familiarity with RESTful APIs and GraphQL",
+          "Unit testing experience (Jest, RTL)",
+          "Strong understanding of responsive design and accessibility (a11y)"
+        ]
+      },
+      {
+        "id": "job-002",
+        "title": "Backend Engineer (Node.js)",
+        "bannerImage": "https://source.unsplash.com/1200x400/?backend,server,code",
+        "location": "San Francisco, CA",
+        "salary": "$95,000 - $125,000",
+        "jobType": "Full-time",
+        "description": "Design and implement scalable backend services and APIs powering our core product.",
+        "requirements": [
+          "Strong Node.js experience (Express, NestJS or similar)",
+          "Experience with SQL and NoSQL databases",
+          "Knowledge of microservices and event-driven architecture",
+          "Familiarity with Docker and container orchestration",
+          "Good debugging and performance tuning skills"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "comp-002",
+    "name": "Anadolu Ajansi",
+    "logo": "https://images.seeklogo.com/logo-png/0/1/anadolu-ajansi-aa-turkish-news-agency-logo-png_seeklogo-8647.png",
+    "location": "New York, NY, USA",
+    "website": "https://brightpixel.agency",
+    "industry": "Marketing & Advertising",
+    "owner": "Emma Johnson",
+    "employees": "900 - 1200",
+    "established": "March 22 2015",
+    
+    "jobs": [
+      {
+        "id": "job-003",
+        "title": "Digital Marketing Specialist",
+        "bannerImage": "https://source.unsplash.com/1200x400/?marketing,digital,ads",
+        "location": "New York, NY / Remote",
+        "salary": "$55,000 - $75,000",
+        "jobType": "Part-time",
+        "description": "Plan, execute, and optimize digital campaigns across search and social channels.",
+        "requirements": [
+          "Experience with SEO, SEM and paid social",
+          "Proficiency in Google Analytics and Ads",
+          "Data-driven mindset with A/B testing experience",
+          "Strong copywriting and communication skills",
+          "Ability to manage multiple campaigns simultaneously"
+        ]
+      },
+      {
+        "id": "job-004",
+        "title": "Content Designer",
+        "bannerImage": "https://source.unsplash.com/1200x400/?content,writing,design",
+        "location": "Remote",
+        "salary": "$48,000 - $65,000",
+        "jobType": "Full-time",
+        "description": "Create clear, user-focused content for websites, landing pages, and marketing funnels.",
+        "requirements": [
+          "Excellent writing and editing skills",
+          "Experience with content strategy and UX writing",
+          "Familiarity with CMS systems (WordPress, Contentful)",
+          "Basic understanding of SEO principles",
+          "Collaborative approach with product and design teams"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "comp-003",
+    "name": "Liv Hospital",
+    "logo": "https://images.seeklogo.com/logo-png/36/1/liv-hospital-logo-png_seeklogo-363128.png",
+    "location": "Chicago, IL, USA",
+    "website": "https://medisurehealth.com",
+    "industry": "Healthcare Technology",
+    "owner": "Michael Brown",
+    "employees": "2500 - 3000",
+    "established": "November 18 2018",
+    "jobs": [
+      {
+        "id": "job-005",
+        "title": "Clinical Data Engineer",
+        "bannerImage": "https://source.unsplash.com/1200x400/?healthcare,data,lab",
+        "location": "Chicago, IL",
+        "salary": "$90,000 - $115,000",
+        "jobType": "Full-time",
+        "description": "Manage and process clinical datasets to support analytics and product features.",
+        "requirements": [
+          "Experience with healthcare data formats (HL7, FHIR) is a plus",
+          "Proficiency in Python and SQL",
+          "Experience with ETL pipelines and data warehousing",
+          "Strong data validation and QA skills",
+          "Familiarity with cloud platforms (AWS/Azure/GCP)"
+        ]
+      },
+      {
+        "id": "job-006",
+        "title": "Product Manager - Clinical Tools",
+        "bannerImage": "https://source.unsplash.com/1200x400/?product,manager,healthcare",
+        "location": "Hybrid (Chicago)",
+        "salary": "$105,000 - $135,000",
+        "jobType": "Part-time",
+        "description": "Lead product strategy for clinician-facing tools and pilot deployments with partners.",
+        "requirements": [
+          "Proven product management experience in health tech or SaaS",
+          "Strong stakeholder communication and prioritization skills",
+          "Experience conducting user research with clinicians",
+          "Data-informed decision making and KPI ownership",
+          "Familiarity with regulatory / compliance basics"
+        ]
+      },
+      {
+        "id": "job-0061",
+        "title": "Product Manager - Clinical Tools",
+        "bannerImage": "https://source.unsplash.com/1200x400/?product,manager,healthcare",
+        "location": "Hybrid (Chicago)",
+        "salary": "$105,000 - $135,000",
+        "jobType": "Part-time",
+        "description": "Lead product strategy for clinician-facing tools and pilot deployments with partners.",
+        "requirements": [
+          "Proven product management experience in health tech or SaaS",
+          "Strong stakeholder communication and prioritization skills",
+          "Experience conducting user research with clinicians",
+          "Data-informed decision making and KPI ownership",
+          "Familiarity with regulatory / compliance basics"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "comp-004",
+    "name": "Okaya Green Energy",
+    "logo": "https://images.seeklogo.com/logo-png/36/1/okaya-green-energy-logo-png_seeklogo-366584.png",
+    "location": "Austin, TX, USA",
+    "website": "https://greengrid.energy",
+    "industry": "Renewable Energy",
+    "owner": "Sophia Lee",
+    "employees": "800 - 1000",
+    "established": "January 5 2012",
+    "jobs": [
+      {
+        "id": "job-007",
+        "title": "Solar Project Engineer",
+        "bannerImage": "https://source.unsplash.com/1200x400/?solar,energy,panels",
+        "location": "Austin, TX",
+        "salary": "$70,000 - $95,000",
+        "jobType": "Full-time",
+        "description": "Design and oversee installation of commercial solar PV systems.",
+        "requirements": [
+          "Degree in electrical or mechanical engineering",
+          "Experience with PV system design and site assessments",
+          "Familiarity with electrical codes and safety practices",
+          "Strong project management skills",
+          "Willingness to travel to installation sites"
+        ]
+      },
+      {
+        "id": "job-008",
+        "title": "Field Service Technician",
+        "bannerImage": "https://source.unsplash.com/1200x400/?technician,field,solar",
+        "location": "Texas (regional)",
+        "salary": "$45,000 - $60,000",
+        "jobType": "Full-time",
+        "description": "Install, troubleshoot, and maintain solar systems for residential customers.",
+        "requirements": [
+          "Hands-on electrical experience",
+          "Comfort working outdoors and at heights",
+          "Customer-facing communication skills",
+          "Basic troubleshooting for inverters and panels",
+          "Valid driver's license"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "comp-005",
+    "name": "FinNova",
+    "logo": "https://images.seeklogo.com/logo-png/45/1/finnova-logo-png_seeklogo-453869.png",
+    "location": "London, UK",
+    "website": "https://finnova.finance",
+    "industry": "Financial Technology",
+    "owner": "David Miller",
+    "employees": "1200 - 1500",
+    "established": "August 14 2014",
+    "jobs": [
+      {
+        "id": "job-009",
+        "title": "Quantitative Analyst",
+        "bannerImage": "https://source.unsplash.com/1200x400/?finance,data,analysis",
+        "location": "London, UK / Hybrid",
+        "salary": "£65,000 - £95,000",
+        "jobType": "Full-time",
+        "description": "Develop models to price products and manage risk for trading strategies.",
+        "requirements": [
+          "Strong mathematical and statistical background",
+          "Experience with Python (NumPy, pandas) or R",
+          "Familiarity with financial instruments and markets",
+          "Experience with time-series modelling",
+          "Ability to communicate complex results clearly"
+        ]
+      },
+      {
+        "id": "job-010",
+        "title": "Backend Engineer (Go)",
+        "bannerImage": "https://source.unsplash.com/1200x400/?golang,backend,server",
+        "location": "Remote",
+        "salary": "£60,000 - £85,000",
+        "jobType": "Full-time",
+        "description": "Build low-latency services for payments and account processing.",
+        "requirements": [
+          "Production experience with Go",
+          "Knowledge of distributed systems and concurrency",
+          "Familiarity with message queues (Kafka, RabbitMQ)",
+          "Experience with SQL and high-throughput databases",
+          "Monitoring and observability experience"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "comp-006",
+    "name": "Printing",
+    "logo": "https://images.seeklogo.com/logo-png/27/1/printing-logo-png_seeklogo-274679.png",
+    "location": "Toronto, Canada",
+    "website": "https://learnsphere.io",
+    "industry": "Education Technology",
+    "owner": "David Miller",
+    "employees": "1200 - 1500",
+    "established": "August 14 2014",
+    "jobs": [
+      {
+        "id": "job-011",
+        "title": "Instructional Designer",
+        "bannerImage": "https://images.seeklogo.com/logo-png/27/1/printing-logo-png_seeklogo-274679.png",
+        "location": "Remote",
+        "salary": "CAD 60,000 - CAD 80,000",
+        "jobType": "Full-time",
+        "description": "Design microlearning modules and interactive e-learning content.",
+        "requirements": [
+          "Experience with LMS platforms and authoring tools",
+          "Strong writing and storytelling skills",
+          "Understanding of instructional design models (ADDIE, SAM)",
+          "Experience with assessments and learning analytics",
+          "Collaborative mindset with PMs and SMEs"
+        ]
+      },
+      {
+        "id": "job-012",
+        "title": "Frontend Developer (EdTech)",
+        "bannerImage": "https://source.unsplash.com/1200x400/?education,web,developer",
+        "location": "Toronto, Canada / Hybrid",
+        "salary": "CAD 65,000 - CAD 90,000",
+        "jobType": "Full-time",
+        "description": "Develop interactive learning experiences for web and mobile.",
+        "requirements": [
+          "Experience with React and TypeScript",
+          "Knowledge of accessibility for educational content",
+          "Experience integrating with LMS and SCORM/xAPI",
+          "Familiar with responsive UI and performance optimization",
+          "Good collaboration with designers and content teams"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "comp-007",
+    "name": "DM Drogerie Markt",
+    "logo": "https://images.seeklogo.com/logo-png/26/1/dm-drogerie-markt-logo-png_seeklogo-261636.png",
+    "location": "Los Angeles, CA, USA",
+    "website": "https://retailflow.co",
+    "industry": "Retail Technology",
+     "owner": "Henry Thompson",
+    "employees": "600 - 800",
+    "established": "September 1 2016",
+    "jobs": [
+      {
+        "id": "job-013",
+        "title": "Store Operations Manager",
+        "bannerImage": "https://source.unsplash.com/1200x400/?retail,store,manager",
+        "location": "Los Angeles, CA",
+        "salary": "$52,000 - $72,000",
+        "jobType": "Full-time",
+        "description": "Manage store staff, inventory, and customer experience to hit KPIs.",
+        "requirements": [
+          "Prior retail management experience",
+          "Strong leadership and scheduling skills",
+          "Inventory control and shrinkage reduction knowledge",
+          "Customer service orientation",
+          "Comfort working weekends/holidays"
+        ]
+      },
+      {
+        "id": "job-014",
+        "title": "Full Stack Engineer",
+        "bannerImage": "https://source.unsplash.com/1200x400/?ecommerce,web,development",
+        "location": "Remote",
+        "salary": "$88,000 - $115,000",
+        "jobType": "Full-time",
+        "description": "Develop features for our B2B e-commerce platform and analytics dashboard.",
+        "requirements": [
+          "Experience with Node.js, Express and React",
+          "Knowledge of relational databases and caching",
+          "Experience building REST/GraphQL APIs",
+          "Familiarity with CI/CD and automated testing",
+          "Experience in e-commerce domain is a plus"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "comp-008",
+    "name": "TransLogix",
+    "logo": "https://images.seeklogo.com/logo-png/23/1/translogix-logo-png_seeklogo-236765.png",
+    "location": "Berlin, Germany",
+    "website": "https://translogix.io",
+    "industry": "Logistics & Supply Chain",
+     "owner": "Isabella Garcia",
+    "employees": "450 - 700",
+    "established": "June 11 2013",
+    "jobs": [
+      {
+        "id": "job-015",
+        "title": "Supply Chain Coordinator",
+        "bannerImage": "https://source.unsplash.com/1200x400/?logistics,warehouse,truck",
+        "location": "Berlin, Germany",
+        "salary": "€42,000 - €58,000",
+        "jobType": "Full-time",
+        "description": "Coordinate shipments, carriers, and inventory flow across Europe.",
+        "requirements": [
+          "Experience in logistics or supply chain operations",
+          "Familiarity with TMS/WMS software",
+          "Strong organizational and communication skills",
+          "Problem-solving under tight timelines",
+          "Fluent in English and German (preferred)"
+        ]
+      },
+      {
+        "id": "job-016",
+        "title": "Data Analyst - Logistics",
+        "bannerImage": "https://source.unsplash.com/1200x400/?data,analytics,logistics",
+        "location": "Remote (Europe)",
+        "salary": "€48,000 - €67,000",
+        "jobType": "Full-time",
+        "description": "Analyze route, cost, and performance data to improve delivery efficiency.",
+        "requirements": [
+          "Strong SQL and Excel skills",
+          "Experience with BI tools (Looker, Tableau, PowerBI)",
+          "Understanding of logistics KPIs",
+          "Experience with Python/R for data analysis",
+          "Ability to present insights to stakeholders"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "comp-009",
+    "name": "StudioFrame Media",
+    "logo": "https://images.seeklogo.com/logo-png/29/1/live-media-logo-png_seeklogo-293437.png",
+    "location": "Sydney, Australia",
+    "website": "https://studioframe.media",
+    "industry": "Media & Entertainment",
+    "owner": "Alexander Schmidt",
+    "employees": "1000 - 1400",
+    "established": "December 2 2011",
+    "jobs": [
+      {
+        "id": "job-017",
+        "title": "Video Editor",
+        "bannerImage": "https://source.unsplash.com/1200x400/?video,editing,studio",
+        "location": "Sydney, Australia / Remote",
+        "salary": "AUD 60,000 - AUD 85,000",
+        "jobType": "Full-time",
+        "description": "Edit and polish video content for web and broadcast platforms.",
+        "requirements": [
+          "Proficiency in Premiere Pro, Final Cut, or DaVinci Resolve",
+          "Strong storytelling and pacing sense",
+          "Motion graphics experience is a plus",
+          "Ability to work to deadlines in a fast-paced environment",
+          "Comfortable with color grading and audio mixing basics"
+        ]
+      },
+      {
+        "id": "job-018",
+        "title": "Motion Graphics Designer",
+        "bannerImage": "https://source.unsplash.com/1200x400/?motion,graphics,design",
+        "location": "Sydney, Australia",
+        "salary": "AUD 70,000 - AUD 95,000",
+        "jobType": "Full-time",
+        "description": "Create high-quality motion pieces for clients and in-house productions.",
+        "requirements": [
+          "Strong After Effects and Illustrator skills",
+          "Portfolio demonstrating motion work",
+          "Ability to collaborate with editors and producers",
+          "Understanding of branding and visual language",
+          "3D experience (Cinema4D/Blender) is a plus"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "comp-010",
+    "name": "SecureNet Solutions",
+    "logo": "https://images.seeklogo.com/logo-png/12/1/securenet-limited-logo-png_seeklogo-124340.png",
+    "location": "Singapore",
+    "website": "https://securenetsolutions.sg",
+    "industry": "Cybersecurity",
+    "owner": "Kenji Nakamura",
+    "employees": "2000 - 2500",
+    "established": "February 7 2020",
+    "jobs": [
+      {
+        "id": "job-019",
+        "title": "Security Analyst",
+        "bannerImage": "https://source.unsplash.com/1200x400/?cybersecurity,security,analysis",
+        "location": "Singapore",
+        "salary": "SGD 75,000 - SGD 100,000",
+        "jobType": "Full-time",
+        "description": "Monitor security systems, triage alerts and conduct incident investigations.",
+        "requirements": [
+          "Experience with SIEM tools and incident response",
+          "Familiarity with networking and OS internals",
+          "Knowledge of common attack vectors and mitigations",
+          "Good scripting skills (Python/Bash)",
+          "Strong analytical and communication skills"
+        ]
+      },
+      {
+        "id": "job-020",
+        "title": "DevSecOps Engineer",
+        "bannerImage": "https://source.unsplash.com/1200x400/?devops,security,cloud",
+        "location": "Remote / Singapore",
+        "salary": "SGD 90,000 - SGD 130,000",
+        "jobType": "Full-time",
+        "description": "Embed security into CI/CD pipelines and cloud deployments across teams.",
+        "requirements": [
+          "Experience with IaC (Terraform, CloudFormation)",
+          "Knowledge of container security and runtime protections",
+          "Familiarity with CI/CD tooling (Jenkins, GitHub Actions, GitLab)",
+          "Experience with cloud providers (AWS/GCP/Azure)",
+          "Strong automation and scripting skills"
+        ]
+      }
+    ]
+  }
+]

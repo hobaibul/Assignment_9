@@ -1,0 +1,58 @@
+import { createBrowserRouter } from "react-router";
+import RootLayout from "../RootLayout/RootLayout.jsx";
+import Home from "../Pages/Home/Home.jsx";
+import About from "../Pages/About/About.jsx";
+import Company from "../Pages/Company/Company.jsx";
+import Login from "../Pages/Login/Login.jsx";
+import Registration from "../Pages/Registration/Registration.jsx";
+import CompanyDetails from "../Pages/CompanyDetails/CompanyDetails.jsx";
+import JobDetails from "../Pages/JobDetails/JobDetails.jsx";
+import PrivateRoute from "../Component/PrivateRoute/PrivateRoute.jsx";
+
+export const router = createBrowserRouter([
+    {
+        path: "/",
+        Component: RootLayout,
+
+        children: [
+            {
+                path: "/",
+                Component: Home,
+                loader: () => fetch('/Data.json')
+            },
+            {
+                path: "/about",
+                element: (
+                    <PrivateRoute>
+                        <About></About>
+                    </PrivateRoute>
+                )
+            },
+            {
+                path: "/company",
+                Component: Company,
+            },
+            {
+                path: "/login",
+                Component: Login,
+            },
+            {
+                path: "/registration",
+                Component: Registration,
+            },
+            {
+                path: "/Companydetails/:id",
+                element: (
+                    <PrivateRoute>
+                        <CompanyDetails></CompanyDetails>
+                    </PrivateRoute>
+                ),
+                loader: () => fetch('/Data.json'),
+
+            },
+
+
+        ]
+    },
+]);
+
