@@ -29,10 +29,7 @@ export const router = createBrowserRouter([
                     </PrivateRoute>
                 )
             },
-            {
-                path: "/company",
-                Component: Company,
-            },
+          
             {
                 path: "/login",
                 Component: Login,
@@ -41,7 +38,16 @@ export const router = createBrowserRouter([
                 path: "/registration",
                 Component: Registration,
             },
+            {
+                path: "/Companydetails/:id",
+                element: (
+                    <PrivateRoute>
+                        <CompanyDetails></CompanyDetails>
+                    </PrivateRoute>
+                ),
+                loader: () => fetch('/Data.json'),
 
+            },
             {
                 path: "/profile",
                 Component: Profile
