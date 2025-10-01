@@ -32,7 +32,14 @@ export const router = createBrowserRouter([
                 path: "/company",
                 Component: Company,
             },
-
+            {
+                path: "/login",
+                Component: Login,
+            },
+            {
+                path: "/registration",
+                Component: Registration,
+            },
             {
                 path: "/Companydetails/:id",
                 element: (
