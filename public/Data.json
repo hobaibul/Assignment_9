@@ -19,11 +19,11 @@
         "jobType": "Part-time",
         "description": "Build responsive, accessible web interfaces and collaborate with design and backend teams.",
         "requirements": [
-          "Proficient in HTML, CSS, and modern JavaScript (ES6+)",
+          " HTML, CSS, and modern JavaScript (ES6+)",
           "Experience with React (hooks, context) or Vue 3",
           "Familiarity with RESTful APIs and GraphQL",
           "Unit testing experience (Jest, RTL)",
-          "Strong understanding of responsive design and accessibility (a11y)"
+          "Strong understanding of responsive design "
         ]
       },
       {
@@ -74,6 +74,38 @@
       },
       {
         "id": "job-004",
+        "title": "Content Designer",
+        "bannerImage": "https://source.unsplash.com/1200x400/?content,writing,design",
+        "location": "Remote",
+        "salary": "$48,000 - $65,000",
+        "jobType": "Full-time",
+        "description": "Create clear, user-focused content for websites, landing pages, and marketing funnels.",
+        "requirements": [
+          "Excellent writing and editing skills",
+          "Experience with content strategy and UX writing",
+          "Familiarity with CMS systems (WordPress, Contentful)",
+          "Basic understanding of SEO principles",
+          "Collaborative approach with product and design teams"
+        ]
+      },
+      {
+        "id": "job-0041",
+        "title": "Content Designer",
+        "bannerImage": "https://source.unsplash.com/1200x400/?content,writing,design",
+        "location": "Remote",
+        "salary": "$48,000 - $65,000",
+        "jobType": "Full-time",
+        "description": "Create clear, user-focused content for websites, landing pages, and marketing funnels.",
+        "requirements": [
+          "Excellent writing and editing skills",
+          "Experience with content strategy and UX writing",
+          "Familiarity with CMS systems (WordPress, Contentful)",
+          "Basic understanding of SEO principles",
+          "Collaborative approach with product and design teams"
+        ]
+      },
+      {
+        "id": "job-0042",
         "title": "Content Designer",
         "bannerImage": "https://source.unsplash.com/1200x400/?content,writing,design",
         "location": "Remote",
@@ -180,6 +212,22 @@
       },
       {
         "id": "job-008",
+        "title": "Field Service Technician",
+        "bannerImage": "https://source.unsplash.com/1200x400/?technician,field,solar",
+        "location": "Texas (regional)",
+        "salary": "$45,000 - $60,000",
+        "jobType": "Full-time",
+        "description": "Install, troubleshoot, and maintain solar systems for residential customers.",
+        "requirements": [
+          "Hands-on electrical experience",
+          "Comfort working outdoors and at heights",
+          "Customer-facing communication skills",
+          "Basic troubleshooting for inverters and panels",
+          "Valid driver's license"
+        ]
+      },
+      {
+        "id": "job-0081",
         "title": "Field Service Technician",
         "bannerImage": "https://source.unsplash.com/1200x400/?technician,field,solar",
         "location": "Texas (regional)",
@@ -410,6 +458,22 @@
         "location": "Sydney, Australia",
         "salary": "AUD 70,000 - AUD 95,000",
         "jobType": "Full-time",
+        "description": "Create high-quality motion pieces for clients and in-house productions.",
+        "requirements": [
+          "Strong After Effects and Illustrator skills",
+          "Portfolio demonstrating motion work",
+          "Ability to collaborate with editors and producers",
+          "Understanding of branding and visual language",
+          "3D experience (Cinema4D/Blender) is a plus"
+        ]
+      },
+      {
+        "id": "job-0181",
+        "title": "Motion Graphics Designer",
+        "bannerImage": "https://source.unsplash.com/1200x400/?motion,graphics,design",
+        "location": "Sydney, Australia",
+        "salary": "AUD 70,000 - AUD 95,000",
+        "jobType": "Part-time",
         "description": "Create high-quality motion pieces for clients and in-house productions.",
         "requirements": [
           "Strong After Effects and Illustrator skills",

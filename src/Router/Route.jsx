@@ -11,6 +11,7 @@ import PrivateRoute from "../Component/PrivateRoute/PrivateRoute.jsx";
 import Profile from "../Pages/Profile/Profile.jsx";
 import CompanyPage from "../Pages/CompanyPage/CompanyPage.jsx";
 import Jobs from "../Pages/Jobs/Jobs.jsx";
+import SubmitForm from "../Component/SubmitForm/SubmitForm.jsx";
 
 export const router = createBrowserRouter([
     {
@@ -66,6 +67,10 @@ export const router = createBrowserRouter([
                 path: "/companypage",
                 loader: () => fetch('/Data.json'),
                 Component: CompanyPage
+            },
+            {
+                path: "/form",
+                Component: SubmitForm
             }
 
 

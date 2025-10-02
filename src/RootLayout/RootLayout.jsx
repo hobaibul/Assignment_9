@@ -4,6 +4,7 @@ import Header from '../Component/Header/Header';
 import { auth } from '../firebase/firebase.config';
 import { createUserWithEmailAndPassword, onAuthStateChanged, sendPasswordResetEmail, signInWithEmailAndPassword, signOut, updateProfile } from 'firebase/auth';
 import Hero from '../Component/Hero/Hero';
+import Footer from '../Pages/Footer/Footer';
 
 export const MainContext = createContext();
 
@@ -74,6 +75,7 @@ const RootLayout = () => {
             <MainContext.Provider value={ContextValue}>
                 <Header></Header>
                 <Outlet></Outlet>
+
             </MainContext.Provider>
         </div>
     );

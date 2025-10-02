@@ -1,8 +1,8 @@
 import React from 'react';
 import { FaLocationDot } from 'react-icons/fa6';
-import { MdOutlineAccessTimeFilled } from 'react-icons/md';
+import { MdOutlineAccessTimeFilled, MdOutlineArrowRightAlt } from 'react-icons/md';
 import { HiH1 } from 'react-icons/hi2';
-import { Outlet, useLoaderData, useParams } from 'react-router';
+import { Link, Outlet, useLoaderData, useParams } from 'react-router';
 
 const CompanyDetails = () => {
     const { id } = useParams()
@@ -13,7 +13,7 @@ const CompanyDetails = () => {
 
     console.log(CompanyData);
 
-    const { name, logo, location, website, industry, owner, employees, established } = CompanyData;
+    const { name, logo, location, website, industry, owner, employees, established, salary } = CompanyData;
 
 
     return (
@@ -119,7 +119,7 @@ const CompanyDetails = () => {
                                             </div>
                                             <div className='flex gap-2 items-center'>
                                                 <span><MdOutlineAccessTimeFilled /></span>
-                                                <p>50 min ago</p>
+                                                <p>{job.salary}</p>
                                             </div>
                                             <div>
                                                 <p>{job.jobType}</p>
@@ -128,7 +128,86 @@ const CompanyDetails = () => {
                                         <div className='flex justify-between bg-hero p-5'>
 
                                             <h1>Experience : 2 - 3 years</h1>
-                                            <button>Apply Now</button>
+                                         
+                                            <button className="btn" onClick={() => document.getElementById('my_modal_4').showModal()}>Details</button>
+                                            <dialog id="my_modal_4" className="modal">
+                                                <div className="modal-box w-11/12 max-w-5xl">
+
+                                                    <div className="px-4 py-16 mx-auto sm:max-w-xl md:max-w-full lg:max-w-screen-xl md:px-24 lg:px-8 lg:py-20 dark:bg-gray-100 dark:text-gray-800" bis_skin_checked="1">
+                                                        <h2 className="mb-8 text-4xl font-bold leading-none text-center">What do we have to offer?</h2>
+                                                        <ul className="grid gap-3 md:grid-cols-2 lg:grid-cols-3">
+                                                            <li className="flex items-center space-x-2">
+                                                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" className="w-5 h-5 fill-current dark:text-violet-600">
+                                                                    <path d="M426.072,86.928A238.75,238.75,0,0,0,88.428,424.572,238.75,238.75,0,0,0,426.072,86.928ZM257.25,462.5c-114,0-206.75-92.748-206.75-206.75S143.248,49,257.25,49,464,141.748,464,255.75,371.252,462.5,257.25,462.5Z"></path>
+                                                                    <polygon points="221.27 305.808 147.857 232.396 125.23 255.023 221.27 351.063 388.77 183.564 366.142 160.937 221.27 305.808"></polygon>
+                                                                </svg>
+                                                                <span>{job.title}</span>
+                                                            </li>
+                                                            <li className="flex items-center space-x-2">
+                                                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" className="w-5 h-5 fill-current dark:text-violet-600">
+                                                                    <path d="M426.072,86.928A238.75,238.75,0,0,0,88.428,424.572,238.75,238.75,0,0,0,426.072,86.928ZM257.25,462.5c-114,0-206.75-92.748-206.75-206.75S143.248,49,257.25,49,464,141.748,464,255.75,371.252,462.5,257.25,462.5Z"></path>
+                                                                    <polygon points="221.27 305.808 147.857 232.396 125.23 255.023 221.27 351.063 388.77 183.564 366.142 160.937 221.27 305.808"></polygon>
+                                                                </svg>
+                                                                <span>Salary: {job.salary} </span>
+                                                            </li>
+                                                            <li className="flex items-center space-x-2">
+                                                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" className="w-5 h-5 fill-current dark:text-violet-600">
+                                                                    <path d="M426.072,86.928A238.75,238.75,0,0,0,88.428,424.572,238.75,238.75,0,0,0,426.072,86.928ZM257.25,462.5c-114,0-206.75-92.748-206.75-206.75S143.248,49,257.25,49,464,141.748,464,255.75,371.252,462.5,257.25,462.5Z"></path>
+                                                                    <polygon points="221.27 305.808 147.857 232.396 125.23 255.023 221.27 351.063 388.77 183.564 366.142 160.937 221.27 305.808"></polygon>
+                                                                </svg>
+                                                                <span>{job.jobType}</span>
+                                                            </li>
+                                                            <li className="flex items-center space-x-2 col-span-3">
+                                                                <div>
+                                                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" className="w-5 h-5 fill-current dark:text-violet-600">
+                                                                        <path d="M426.072,86.928A238.75,238.75,0,0,0,88.428,424.572,238.75,238.75,0,0,0,426.072,86.928ZM257.25,462.5c-114,0-206.75-92.748-206.75-206.75S143.248,49,257.25,49,464,141.748,464,255.75,371.252,462.5,257.25,462.5Z"></path>
+                                                                        <polygon points="221.27 305.808 147.857 232.396 125.23 255.023 221.27 351.063 388.77 183.564 366.142 160.937 221.27 305.808"></polygon>
+                                                                    </svg>
+                                                                </div>
+                                                                <h2 className="text-lg mb-3 w-5/12 mt-2">Requirements:</h2>
+                                                                <br />
+                                                                <span>
+
+                                                                    <div className="mt-4">
+
+                                                                        <ul className="grid grid-cols-1 md:grid-cols-2 gap-3">
+                                                                            {job.requirements.map((r, index) => (
+                                                                                <li
+                                                                                    key={index}
+                                                                                    className="flex items-start gap-2 text-gray-700"
+                                                                                >
+                                                                                    <span className="text-violet-600 text-xl mt-1">
+                                                                                        <MdOutlineArrowRightAlt />
+                                                                                    </span>
+                                                                                    <p>{r}</p>
+                                                                                </li>
+                                                                            ))}
+                                                                        </ul>
+                                                                    </div>
+                                                                </span>
+                                                            </li>
+
+                                                        </ul>
+                                                        <div className="flex justify-end">
+
+
+                                                            <Link to="/form">
+                                                                <button className='btn btn-primary' >Apply Now</button>
+                                                            </Link>
+
+                                                        </div>
+
+                                                    </div>
+
+
+                                                    <div className="modal-action">
+                                                        <form method="dialog">
+                                                            {/* if there is a button, it will close the modal */}
+                                                            <button className="btn">Close</button>
+                                                        </form>
+                                                    </div>
+                                                </div>
+                                            </dialog>
 
                                         </div>
                                     </div>

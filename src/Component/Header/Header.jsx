@@ -1,6 +1,7 @@
 import React, { useContext } from 'react';
 import { Link, NavLink, useNavigate } from 'react-router';
 import { MainContext } from '../../RootLayout/RootLayout';
+import logo2 from '../../assets/image/logo2.png';
 
 const Header = () => {
     const navigation = useNavigate();
@@ -10,35 +11,36 @@ const Header = () => {
 
         <div>
             <header className="p-4 dark:bg-gray-100 dark:text-gray-800">
-                <div className="container flex justify-between h-16 mx-auto" bis_skin_checked="1">
-                    <div className='w-16'>
-                        <Link to='/'>
-                            <img src="https://img.freepik.com/premium-vector/free-vector-beautiful-flying-hummingbird-design-element-banners-posters-leaflets-brochur_1009653-1.jpg?semt=ais_hybrid&w=740&q=80" alt="" />
+                <div className="container flex justify-between items-center h-16 mx-auto">
+                    <div>
+                        <Link to="/">
+                            <img className="w-56" src={logo2} alt="Logo" />
                         </Link>
                     </div>
 
 
+
                     <ul className="items-stretch hidden space-x-3 lg:flex">
                         <li className="flex">
-                            <NavLink to="/" className="flex items-center px-4 -mb-1 border-b-2">
+                            <NavLink to="/" className="flex items-center px-4 -mb-1 ">
                                 Home
                             </NavLink>
                         </li>
                         <li className="flex">
-                            <NavLink to="/companypage" className="flex items-center px-4 -mb-1 border-b-2">
+                            <NavLink to="/companypage" className="flex items-center px-4 -mb-1 ">
                                 Company
                             </NavLink>
                         </li>
                         <li className="flex">
-                            <NavLink to="/jobs" className="flex items-center px-4 -mb-1 border-b-2">
+                            <NavLink to="/jobs" className="flex items-center px-4 -mb-1 ">
                                 Jobs
                             </NavLink>
                         </li>
                     </ul>
                     <div className="items-center flex-shrink-0 hidden lg:flex gap-4" bis_skin_checked="1">
-                        <div className='w-12 h-12 rounded-full '>
+                        <div className='w-12 h-10 rounded-full '>
                             <Link to="/Profile">
-                                <img src={`${user ? user.photoURL : ""}`} alt="" />
+                                <img className='rounded-full w-12 h-12' src={`${user ? user.photoURL : ""}`} alt="" />
                             </Link>
                         </div>
 
@@ -77,8 +79,8 @@ const Header = () => {
                         </svg>
                     </button>
                 </div>
-            </header>
-        </div>
+            </header >
+        </div >
     );
 };
 

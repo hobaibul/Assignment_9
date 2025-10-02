@@ -35,7 +35,7 @@ const Login = () => {
 
     }
     return (
-        <div className="w-full max-w-md p-4 rounded-md shadow sm:p-8 mx-auto mt-10 bg-gray-100 text-gray-800" bis_skin_checked="1">
+        <div className="w-full max-w-md p-4 rounded-md shadow sm:p-8 mx-auto mt-10 bg-gray-100 text-gray-800 mb-10" bis_skin_checked="1">
             <h2 className="mb-3 text-3xl font-semibold text-center">Login to your account</h2>
             <p className="text-sm text-center dark:text-gray-600">Dont have account?
                 <NavLink to="/registration" className="focus:underline hover:underline">Registration here</NavLink>
@@ -68,7 +68,7 @@ const Login = () => {
                         <input type="password" name="password" id="password" placeholder="*****" className="w-full px-3 py-2 border rounded-md dark:border-gray-300 dark:bg-gray-50 dark:text-gray-800 focus:dark:border-violet-600" />
                     </div>
                 </div>
-                <button type="submit" className="w-full px-8 py-3 font-semibold rounded-md bg-violet-600 text-gray-50">Sign in</button>
+                <button type="submit" className="w-full px-8 py-3 font-semibold rounded-md bg-violet-600 text-gray-50 cursor-pointer">Sign in</button>
             </form>
 
         </div>

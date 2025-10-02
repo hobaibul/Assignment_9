@@ -61,7 +61,7 @@ const Registration = () => {
     }
 
     return (
-        <div className="flex flex-col max-w-md p-6 rounded-md sm:p-10 mx-auto mt-10 bg-gray-100 dark:text-gray-800" bis_skin_checked="1">
+        <div className="flex flex-col max-w-md p-6 rounded-md sm:p-10 mx-auto mt-10 bg-gray-100 dark:text-gray-800 mb-10" bis_skin_checked="1">
             <div className="mb-8 text-center" bis_skin_checked="1">
                 <h1 className="my-3 text-4xl font-bold">Registration</h1>
                 <p className="text-sm dark:text-gray-600">Registration your new account</p>
@@ -98,10 +98,10 @@ const Registration = () => {
                 </div>
                 <div className="space-y-2" bis_skin_checked="1">
                     <div bis_skin_checked="1">
-                        <button type="submit" className="w-full px-8 py-3 font-semibold rounded-md bg-violet-600 text-gray-50">Sign in</button>
+                        <button type="submit" className="w-full px-8 py-3 font-semibold rounded-md bg-violet-600 text-gray-50 cursor-pointer">Registration</button>
                     </div>
                     <p className="px-6 text-sm text-center dark:text-gray-600">Don't have an account yet?
-                        <NavLink to="/login" className="hover:underline dark:text-violet-600">Login</NavLink>.
+                        <NavLink to="/login" className="hover:underline dark:text-violet-600 cursor-pointer">Login</NavLink>.
                     </p>
                 </div>
             </form>
