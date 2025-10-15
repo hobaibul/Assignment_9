@@ -36,7 +36,7 @@ const Jobs = () => {
     }
 
     return (
-        <div className="py-12">
+        <div className="py-12 bg-hero">
             <h1 className="text-3xl font-bold text-center text-[#7f22fe] mb-10">All Jobs</h1>
 
             <div className="w-11/12 mx-auto grid gap-6 md:grid-cols-1 lg:grid-cols-2">

@@ -10,7 +10,7 @@ const Header = () => {
     return (
 
         <div>
-            <header className="p-4 dark:bg-gray-100 dark:text-gray-800">
+            <header className="p-4 bg-normal dark:text-gray-800">
                 <div className="container flex justify-between items-center h-16 mx-auto">
                     <div>
                         <Link to="/">
