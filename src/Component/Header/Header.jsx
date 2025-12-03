@@ -8,7 +8,6 @@ const Header = () => {
 
     const { handleLogOut, user } = useContext(MainContext);
     return (
-
         <div>
             <header className="p-4 bg-normal dark:text-gray-800">
                 <div className="container flex justify-between items-center h-16 mx-auto">
@@ -40,7 +39,7 @@ const Header = () => {
                     <div className="items-center flex-shrink-0 hidden lg:flex gap-4" bis_skin_checked="1">
                         <div className='w-12 h-10 rounded-full '>
                             <Link to="/Profile">
-                                <img className='rounded-full w-12 h-12' src={`${user ? user.photoURL : ""}`} alt="" />
+                                <img className='rounded-full w-12 h-12' src={`${user ? user.photo : ""}`} alt="" />
                             </Link>
                         </div>
 
